@@ -1,10 +1,10 @@
 📄 Privacy Policy for Photo2PDF
 Effective Date: October 25, 2025
-Developer: Your Name or Company Name
+Developer: Mpho Mulaudzi
 App Name: Photo2PDF
 
 1. Introduction
-Welcome to Photo2PDF (the “App”), developed by [Your Name / Company Name] (“we”, “our”, “us”).
+Welcome to Photo2PDF (the “App”), developed by Mpho Mulaudzi.
 This Privacy Policy explains how we handle your information when you use our mobile application Photo2PDF, which allows users to convert images stored on their device into PDF documents.
 
 We value your privacy and are committed to protecting it. By using the App, you agree to the terms described in this Privacy Policy.
